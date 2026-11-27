@@ -2,7 +2,7 @@
 
 Sitio web profesional para una psicóloga clínica: presentación, servicios, preguntas frecuentes y reserva de sesiones por WhatsApp.
 
-### 🔗 [Ver el sitio en vivo →](https://www.psicologiaaturimo.cl)
+### 🔗 [Ver el sitio en vivo →](https://www.psicologiaaturitmo.cl)
 
 > **Nota:** este repositorio es solo una **vista previa**. El código fuente completo es privado y no se publica aquí.
 
